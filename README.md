@@ -552,6 +552,8 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[xctools](https://github.com/nzrsky/xctools-mcp-server)** - 🍎 MCP server for Xcode's xctrace, xcrun, xcodebuild.
 - **[YouTube](https://github.com/anaisbetts/mcp-youtube)** - Fetch YouTube subtitles
 - **[Yuga Planner](https://github.com/blackopsrepl/yuga-planner)** - AI Task schedule planning with LLamaIndex and Timefold: breaks down a task description and schedules it around an existing calendar
+- **[AgentShield MCP](https://github.com/233333hi/agentshield-mcp)** - Pure-stdlib local MCP server for prompt-injection scanning, tool-poisoning detection, and reversible PII redaction.
+- **[QuantMCP OSS](https://github.com/233333hi/quantmcp-oss)** - Zero-dependency read-only MCP server with 7 deterministic portfolio math tools (VaR/CVaR, Sharpe/Sortino, fractional Kelly log-growth, cash-and-carry basis).
 
 ## Clients
 
